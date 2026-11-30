@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Yandex Cleaner
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
-@version        1.0.18
+@version        1.0.20
 @author         After_F aka MichaelOnlyOne
 @updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/yandex.user.css
 ==/UserStyle== */
@@ -40,8 +40,8 @@ div:has(> span > span > a[data-testid="orb-global-bar-monetization-item"]) {
 }
 
 @-moz-document url-prefix("https://dzen.ru/") {
-[id="ya-dist-link_bro"],
-[class*="corner-banner__root"] {
+div[id$="-link_bro"],
+[class*="corner-banner"] {
   display: none !important;
   visibility: hidden !important;
   height: 0 !important;
@@ -55,7 +55,8 @@ div:has(> span > span > a[data-testid="orb-global-bar-monetization-item"]) {
 .Distribution,
 div:has(> #reedhm-rreed),
 #reedhm-rreed,
-section[data-test-id="feed"] {
+section[data-test-id="feed"],
+div[class*="plus-link"] {
   display: none !important;
   visibility: hidden !important;
   height: 0 !important;
