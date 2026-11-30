@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Yandex Cleaner
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
-@version        1.0.17
+@version        1.0.18
 @author         After_F aka MichaelOnlyOne
 @updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/yandex.user.css
 ==/UserStyle== */
@@ -14,13 +14,15 @@
 [class*="MobileAppPromo"],
 [class*="mobileAppBanner"],
 [class*="BottomBanner"],
+div[data-test-id="promopopup"],
 div[data-testid="left-column_ecosystem-footer"],
 div:has(> div > a[class*="DisableAdsButton__button"]),
 div[class^="FloatingButton-m__container"],
 [class*="PopupAggressivePromoApps"],
 a.sidebarPromo,
 .Modal-Content:has([class*="Fullscreen_promoContentWrapper_"]),
-[data-testid="floating-buttons"] {
+[data-testid="floating-buttons"],
+div[data-testid="yagpt-neurofilter-banner-portal"] + div:not([data-testid]) {
   display: none !important;
   visibility: hidden !important;
   height: 0 !important;
