@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Rutube
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
-@version        1.0.25
+@version        1.0.26
 @author         After_F aka MichaelOnlyOne
 @updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/rutube.user.css
 ==/UserStyle== */
@@ -13,8 +13,8 @@ div:has(>[class*="promocode-disable-ad-24hours-topline-banner-module"]), /*Пр�
 [class*="wdp-header-application-module"] /*Реклама приложения на пк*/
 {display: none !important;}
 }
-
 @-moz-document url-prefix("https://rutube.ru/video/") {
+[class*="pause-screen-module"]:has(>[data-testid="recommendations-list recommendationInPlayer"]), [class*="pause-screen-module"]:has(+[class*="pause-screen-module"]:has(>[data-testid="recommendations-list recommendationInPlayer"])), /*Рекомендации в плеере*/
 html:not(:has([data-floating-ui-portal])) section:has(> [class*="ruwiki"]),  /*Скрыть "Спросить рувики", но только если нет 
 туториал блюра*/
 html:not(:has([data-floating-ui-portal])) [class="video-page-layout-module__right"]:not(:has([class*="sideOverlayPlaylist"])), /*Впринципи правый блок чтобы справа не было пустоты, но только если нет плейлиста*/
