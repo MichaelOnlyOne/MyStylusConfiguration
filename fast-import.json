@@ -1,0 +1,102 @@
+[
+  {
+    "enabled": true,
+    "sections": [
+      {
+        "code": ""
+      }
+    ],
+    "name": "rutube.user.css",
+    "sourceCode": "/* ==UserStyle==\n@name           rutube.user.css\n@namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration\n@version        0.0.1\n@author         After_F aka MichaelOnlyOne\n@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/rutube.user.css\n==/UserStyle== */\n",
+    "usercssData": {
+      "name": "rutube.user.css",
+      "namespace": "https://github.com/MichaelOnlyOne/MyStylusConfiguration",
+      "version": "0.0.1",
+      "author": "After_F aka MichaelOnlyOne",
+      "updateURL": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/rutube.user.css"
+    },
+    "author": "After_F aka MichaelOnlyOne",
+    "_id": "81ac553d-f41a-46ff-9b70-b22bf38dc36c",
+    "updateUrl": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/rutube.user.css"
+  },
+  {
+    "enabled": true,
+    "sections": [
+      {
+        "code": ""
+      }
+    ],
+    "name": "school-mos-ru.user.css",
+    "sourceCode": "/* ==UserStyle==\n@name           school-mos-ru.user.css\n@namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration\n@version        0.0.1\n@author         After_F aka MichaelOnlyOne\n@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/school-mos-ru.user.css\n==/UserStyle== */\n",
+    "usercssData": {
+      "name": "school-mos-ru.user.css",
+      "namespace": "https://github.com/MichaelOnlyOne/MyStylusConfiguration",
+      "version": "0.0.1",
+      "author": "After_F aka MichaelOnlyOne",
+      "updateURL": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/school-mos-ru.user.css"
+    },
+    "author": "After_F aka MichaelOnlyOne",
+    "_id": "0060712e-c1a2-43a3-aee6-61b7660c8c58",
+    "updateUrl": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/school-mos-ru.user.css"
+  },
+  {
+    "enabled": true,
+    "sections": [
+      {
+        "code": ""
+      }
+    ],
+    "name": "t2.user.css",
+    "sourceCode": "/* ==UserStyle==\n@name           t2.user.css\n@namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration\n@version        0.0.1\n@author         After_F aka MichaelOnlyOne\n@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/t2.user.css\n==/UserStyle== */\n",
+    "usercssData": {
+      "name": "t2.user.css",
+      "namespace": "https://github.com/MichaelOnlyOne/MyStylusConfiguration",
+      "version": "0.0.1",
+      "author": "After_F aka MichaelOnlyOne",
+      "updateURL": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/t2.user.css"
+    },
+    "author": "After_F aka MichaelOnlyOne",
+    "_id": "e81be002-5d9e-4380-a64c-708341ca2b9d",
+    "updateUrl": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/t2.user.css"
+  },
+  {
+    "enabled": true,
+    "sections": [
+      {
+        "code": ""
+      }
+    ],
+    "name": "vk.user.css",
+    "sourceCode": "/* ==UserStyle==\n@name           vk.user.css\n@namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration\n@version        0.0.1\n@author         After_F aka MichaelOnlyOne\n@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/vk.user.css\n==/UserStyle== */\n",
+    "usercssData": {
+      "name": "vk.user.css",
+      "namespace": "https://github.com/MichaelOnlyOne/MyStylusConfiguration",
+      "version": "0.0.1",
+      "author": "After_F aka MichaelOnlyOne",
+      "updateURL": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/vk.user.css"
+    },
+    "author": "After_F aka MichaelOnlyOne",
+    "_id": "da5ff55d-c155-4117-8f9f-1c2f90f5f08a",
+    "updateUrl": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/vk.user.css"
+  },
+  {
+    "enabled": true,
+    "sections": [
+      {
+        "code": ""
+      }
+    ],
+    "name": "yandex.user.css",
+    "sourceCode": "/* ==UserStyle==\n@name           yandex.user.css\n@namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration\n@version        0.0.1\n@author         After_F aka MichaelOnlyOne\n@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/yandex.user.css\n==/UserStyle== */\n",
+    "usercssData": {
+      "name": "yandex.user.css",
+      "namespace": "https://github.com/MichaelOnlyOne/MyStylusConfiguration",
+      "version": "0.0.1",
+      "author": "After_F aka MichaelOnlyOne",
+      "updateURL": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/yandex.user.css"
+    },
+    "author": "After_F aka MichaelOnlyOne",
+    "_id": "564ea2f8-5a91-4fd2-aae6-e49f6ee65f13",
+    "updateUrl": "https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/yandex.user.css"
+  }
+]
