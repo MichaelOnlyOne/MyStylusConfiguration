@@ -1,19 +1,13 @@
 /* ==UserStyle==
 @name           Tele2
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
-@version        1.0.10
+@version        1.0.25
 @author         After_F aka MichaelOnlyOne
 @updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/t2.user.css
 ==/UserStyle== */
-@-moz-document domain("t2.ru") {
-[data-cartridge-type="PersonalizedBannerLenta"],
-[class="container container-t2"],
-.promo-container,
-[data-element="PopoverPortal"] {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  width: 0 !important;
-  overflow: hidden !important;
-}
+@-moz-document regexp("https?://([a-z0-9-]+\\.)?t2\\.ru/lk.*") {
+[data-cartridge-type="PersonalizedBannerLenta"], /*Баннер в в самом верху*/
+[data-cartridge-type="ContainerTiles"], [data-cartridge-type="ContainerTwoColumns"], /*Реклама микса и других штук*/
+[data-cartridge-type="PromoContainer"] /*Реклама других сервисов*/
+{display: none !important;}
 }

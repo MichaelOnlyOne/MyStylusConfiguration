@@ -1,67 +1,39 @@
 /* ==UserStyle==
 @name           Yandex Cleaner
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
-@version        1.0.20
+@version        1.0.25
 @author         After_F aka MichaelOnlyOne
 @updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/yandex.user.css
 ==/UserStyle== */
 @-moz-document regexp("https://([a-z0-9-]+\\.)*yandex\\.[a-z]{2,3}/.*") {
-.InfoSpace,
-[class*="SpaceInformer-m__container"],
-[data-testid="get-premium"],
-[class*="FooterPromo"],
-[class*="footerPromo"],
-[class*="MobileAppPromo"],
-[class*="mobileAppBanner"],
-[class*="BottomBanner"],
-div[data-test-id="promopopup"],
-div[data-testid="left-column_ecosystem-footer"],
-div:has(> div > a[class*="DisableAdsButton__button"]),
-div[class^="FloatingButton-m__container"],
-[class*="PopupAggressivePromoApps"],
-a.sidebarPromo,
-.Modal-Content:has([class*="Fullscreen_promoContentWrapper_"]),
-[data-testid="floating-buttons"],
-div[data-testid="yagpt-neurofilter-banner-portal"] + div:not([data-testid]) {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  width: 0 !important;
-  overflow: hidden !important;
+[data-testid*="direct"], /*Часть рекламы в test id содержит слово direct*/
+[class^="direct" i]:not([class="direct" i]), /*Часть рекламы в классе содержит слово direct в начале*/
+[class*="promoapps" i], [class*="promopanel" i], /*Реклама яндекс штук часто содержит в классе promo*/
+div[class="direct" i]:has([class*="needsclick"]), /*Блоки с needsclick это буквально реклама яндекса*/
+div[data-testid="left-column_ecosystem-footer"], /*Реклама подпски и приложения причем реклама на пк*/
+[class*="SpaceInformer"], /* Информация о месте на диске (реклама премиум подписки)*/
+div:has(> div > [class*="DisableAdsButton"]), /* Правая колонка с рекламой и возможно не только она*/
+div:has(>[data-testid="orb-global-bar-logo-link"]), /*Реклама подписки в левом верхнем углу*/
+div:has(>[class*="MonetizationItemContainer"]), /*Реклама премиум (Алмазик с надписью +1ТБ)*/ 
+[class="LeftColumn__InnerWrapperBottom"], /*Попап слева снизу с рекламой подписки для увелечения места на диске*/
+[class*="FloatingButton"], /*Не видел чтобы "FloatingButton" не было не рекламой*/
+[data-testid="get-premium"] /*Реклама покупки премиум*/
+{display: none !important;}
 }
-
-div:has(> span > span > a[data-testid="orb-global-bar-monetization-item"]) {
-  visibility: hidden !important;
-  height: 0 !important;
-  width: 0 !important;
-  overflow: hidden !important;
+@-moz-document url-prefix("https://market.yandex.ru/") {
+[data-banner-manager-id], /* Баннер с рекламой в верхушке и может где ещё */
+li:has([data-apiary-widget-name="@marketfront/EcomAssistantModalTrigger"]), /* Алиса */
+li:has([data-auto="headerFortuneWheelMenuItem"]), /* Казино */
+div[style*="grid-row"]:has([data-zone-name="linkSnippet"][data-zone-data*="advTagInfo"]) /* Банеры вместо товаров */
+{display: none !important;}
 }
-
-}
-
 @-moz-document url-prefix("https://dzen.ru/") {
-div[id$="-link_bro"],
-[class*="corner-banner"] {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  width: 0 !important;
-  overflow: hidden !important;
+[id="ya-dist-link_bro"] /*реклама яндекс браузера*/
+{display: none !important;}
 }
-
-}
-
 @-moz-document url-prefix("https://ya.ru/") {
-.Distribution,
-div:has(> #reedhm-rreed),
-#reedhm-rreed,
-section[data-test-id="feed"],
-div[class*="plus-link"] {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  width: 0 !important;
-  overflow: hidden !important;
-}
-
+a[class*="plus-link"], /*Реклама яндекс плюса в верхней панели*/
+div:has(>[class="Distribution"]), /*Реклама яндекс браузера в верхней панели*/
+div:has(>div>div>[data-test-id="feed"]) /*Рекомендации с товарами понятия не имею зачем вообще есть*/
+{display: none !important;}
 }

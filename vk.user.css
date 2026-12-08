@@ -1,17 +1,21 @@
 /* ==UserStyle==
-@name           VK Cleaner
+@name           Yandex Cleaner
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
-@version        0.0.1
+@version        1.0.20
 @author         After_F aka MichaelOnlyOne
 @updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/vk.user.css
 ==/UserStyle== */
-@-moz-document regexp("^https://([a-z0-9-]+\\.)*[a-z0-9-]*vk\\.ru(/.*)?$") {
-div[style*="padding-bottom: 8px"]:has(.vkuiButton__stretched),
-div[style*="--vkui_internal--row_gap: 0px"] > .vkui-padding-xl:has(> [role="group"]) {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  width: 0 !important;
-  overflow: hidden !important;
+@-moz-document domain("vk.ru") {
+[id="page_bottom_banners_root"], [class*="vkit"]:has(>[class*="vkui-padding-xl"]), /*Реклама входа в аккаунт или его создания*/
+[id*="invite_menu_promo"], /*Реклама яндекс браузера*/
+[id="ads_wrapper"], /*Реклама*/
+[class="Popup__wrap"]:has([class="ModalMenu__body"]>[class*="UnauthorizedActionModal"]) /* Неполное скрытие попапа просящего войти или зарегестрироваться*/
+{display: none !important;}
 }
+@-moz-document regexp("https?://([a-z0-9-]+\\.)*vkvideo\\.ru/video-.*") {
+[class*="VideoHeaderLayout"], /*Верхняя панель*/
+[class*="AsideMenuLayout"], /*Меню навигации*/
+[id="video_recommendations"], [class*="separatorSibling"]:has(+ [id="video_recommendations"]), /*Рекомендации*/
+div:has(>div>[id="video_recommendations"]):not(:has(section[data-testid="video_page_playlist_videos"])) /*Скрытие првой колонки если нет плейлиста*/
+{display: none !important;}
 }

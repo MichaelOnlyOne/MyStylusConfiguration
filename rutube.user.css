@@ -1,40 +1,24 @@
 /* ==UserStyle==
 @name           Rutube
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
-@version        1.0.11
+@version        1.0.25
 @author         After_F aka MichaelOnlyOne
 @updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/rutube.user.css
 ==/UserStyle== */
 @-moz-document url-prefix("https://rutube.ru") {
-.header-logo-wrapper-module__menu,
-nav[class*="menu-content-module__content"],
-.wdp-header-application-module__wrapper,
-.wdp-header-add-content-menu-module__button,
-[class*="wdp-notification-bell-module"],
-.premium-subscription-entrypoint-module__premium-entrypoint,
-.application-module__bottom-content,
-[data-testid="overlay-popup"] {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  width: 0 !important;
-  overflow: hidden !important;
-}
-
+div:has(>[class*="promocode-disable-ad-24hours-topline-banner-module"]), /*Промокод сверху на отключение рекламы на 24 часа*/
+[class*="premium-entrypoint"], /*Значок премиум в верхней панели и возможно не только он*/
+[class*="popup-overlay"], /*Попап при заходе на сайт и возможно не только он*/
+[class*="wdp-notification-bell-module"], /*Значок уведомлений*/
+[class*="wdp-header-application-module"] /*Реклама приложения на пк*/
+{display: none !important;}
 }
 
 @-moz-document url-prefix("https://rutube.ru/video/") {
-[data-testid="recommendations-list recommendationInPlayer"],
-section:has(> .additional-recommendations-module__section),
-.wdp-see-also-module__wrapper,
-#communicationBanner,
-[data-testid="advert-banner"],
-.video-page-layout-module__ruwiki,
-.video-page-layout-module__right:not(:has(.video-playlist-container-view-module__playlist)) {
-  display: none !important;
-  visibility: hidden !important;
-  height: 0 !important;
-  width: 0 !important;
-  overflow: hidden !important;
-}
+html:not(:has([data-floating-ui-portal])) section:has(> [class*="ruwiki"]),  /*Скрыть "Спросить рувики", но только если нет 
+туториал блюра*/
+html:not(:has([data-floating-ui-portal])) [class="video-page-layout-module__right"]:not(:has([class*="sideOverlayPlaylist"])), /*Впринципи правый блок чтобы справа не было пустоты, но только если нет плейлиста*/
+section:has(>[class*="wdp-see-also-module"]), /*Рекомендации справа*/
+section:has(>[class*="additional-recommendations-module__section"]) /*Рекомендации снизу*/
+{display: none !important;}
 }
