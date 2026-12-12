@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           VK Cleaner
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
-@version        1.0.26
+@version        1.0.27
 @author         After_F aka MichaelOnlyOne
 @updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/vk.user.css
 ==/UserStyle== */
@@ -15,5 +15,9 @@
 @-moz-document regexp("https?://([a-z0-9-]+\\.)*vkvideo\\.ru/video-.*") {
 [id="video_recommendations"], [class*="separatorSibling"]:has(+ [id="video_recommendations"]), /*Рекомендации*/
 div:has(>div>[id="video_recommendations"]):not(:has(section[data-testid="video_page_playlist_videos"])) /*Скрытие првой колонки если нет плейлиста*/
+{display: none !important;}
+}
+@-moz-document regexp("https://([a-z0-9-]+\\.)*mail\\.ru/.*") {
+[id="octavius-max-notifications-popup"] /*Реклама Макса*/
 {display: none !important;}
 }
