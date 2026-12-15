@@ -3,7 +3,7 @@
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
 @version        1.0.27
 @author         After_F aka MichaelOnlyOne
-@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/vk.user.css
+@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/cleaners/vk.user.css
 ==/UserStyle== */
 @-moz-document domain("vk.ru") {
 [id="page_bottom_banners_root"], [class*="vkit"]:has(>[class*="vkui-padding-xl"]), /*Реклама входа в аккаунт или его создания*/

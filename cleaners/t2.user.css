@@ -3,7 +3,7 @@
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
 @version        1.0.25
 @author         After_F aka MichaelOnlyOne
-@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/t2.user.css
+@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/cleaners/t2.user.css
 ==/UserStyle== */
 @-moz-document regexp("https?://([a-z0-9-]+\\.)?t2\\.ru/lk.*") {
 [data-cartridge-type="PersonalizedBannerLenta"], /*Баннер в в самом верху*/

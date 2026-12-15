@@ -3,7 +3,7 @@
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
 @version        1.0.27
 @author         After_F aka MichaelOnlyOne
-@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/rutube.user.css
+@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/cleaners/rutube.user.css
 ==/UserStyle== */
 @-moz-document url-prefix("https://rutube.ru") {
 div:has(>[class*="promocode-disable-ad-24hours-topline-banner-module"]), /*Промокод сверху на отключение рекламы на 24 часа*/

@@ -3,7 +3,7 @@
 @namespace      https://github.com/MichaelOnlyOne/MyStylusConfiguration
 @version        1.0.27
 @author         After_F aka MichaelOnlyOne
-@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/yandex.user.css
+@updateURL      https://github.com/MichaelOnlyOne/MyStylusConfiguration/raw/main/cleaners/yandex.user.css
 ==/UserStyle== */
 @-moz-document regexp("https://([a-z0-9-]+\\.)*yandex\\.[a-z]{2,3}/.*") {
 [data-testid*="direct"], /*Часть рекламы в test id содержит слово direct*/
